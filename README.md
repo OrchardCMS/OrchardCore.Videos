@@ -17,7 +17,7 @@ to make a video again, or to change how it appears on YouTube.
 | Video | Length | YouTube | Source |
 | --- | --- | --- | --- |
 | [Admin Culture Picker and the Content-Language Header](videos/admin-culture-and-language-header) | 3:50 | [https://youtu.be/lipnVuOQ3yM](https://youtu.be/lipnVuOQ3yM) | OrchardCMS/OrchardCore |
-| [Admin Dashboard: Build a Start Page for Your Editors](videos/admin-dashboard) |  | not uploaded | OrchardCMS/OrchardCore |
+| [Admin Dashboard: Build a Start Page for Your Editors](videos/admin-dashboard) | 4:48 | [https://youtu.be/ntsvip--znA](https://youtu.be/ntsvip--znA) | OrchardCMS/OrchardCore |
 | [Add Admin Menu Entries to Your Module](videos/admin-menu-add) | 4:46 | [https://youtu.be/M-nks_E-LUM](https://youtu.be/M-nks_E-LUM) | OrchardCMS/OrchardCore |
 | [Admin Menus: Add Your Own Links to the Admin Navigation](videos/admin-menus-custom) | 5:23 | [https://youtu.be/YEWzj98xntI](https://youtu.be/YEWzj98xntI) | OrchardCMS/OrchardCore |
 | [Admin Settings: Tailor the Admin for Your Editors](videos/admin-settings) | 3:34 | [https://youtu.be/_87tZ98HO58](https://youtu.be/_87tZ98HO58) | OrchardCMS/OrchardCore |
