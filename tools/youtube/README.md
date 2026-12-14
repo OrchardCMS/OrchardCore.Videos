@@ -76,6 +76,10 @@ to `unlisted` when it's missing, and the playlists it creates are unlisted. Anyo
 embeds it) can watch an unlisted video, but it doesn't show on the channel or in search. To make one public, set
 `"privacyStatus": "public"` before its release, or change it in YouTube Studio afterwards.
 
+Uploads never notify subscribers: `publish` passes `notifySubscribers=False` to `videos.insert`, so creating many videos
+doesn't email or notify the channel's subscribers each time. The other calls the tool makes (updating a video's metadata,
+unlisting a previous version) don't notify anyone, and the API has no notification option on them.
+
 ## What the API allows, and what it doesn't
 
 - **Uploads from an unaudited API project are locked to private.** YouTube restricts every video uploaded through

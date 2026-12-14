@@ -289,8 +289,10 @@ def cmd_publish(args):
         status["publishAt"] = video["publishAt"]
 
     youtube = service()
+    # notifySubscribers=False: many videos get uploaded, and each one would otherwise email and notify every subscriber.
     request = youtube.videos().insert(
         part="snippet,status",
+        notifySubscribers=False,
         body={"snippet": snippet(video), "status": status},
         media_body=MediaFileUpload(args.file, chunksize=8 * 1024 * 1024, resumable=True),
     )
